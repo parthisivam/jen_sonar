@@ -1,7 +1,7 @@
 package com.illustrate.sonarqube_demo;
 
 /**
- * Hello world!
+ * Hello world Project for testing!
  *
  */
 public class App 
@@ -18,3 +18,4 @@ public class App
         System.out.println(greet("Parthiban"));
     }
 }
+
